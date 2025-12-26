@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "671859400682",
+    "project_id": "women-prevention-1st",
+    "storage_bucket": "women-prevention-1st.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671859400682:android:235e14a2fb884ab5b49c93",
+        "android_client_info": {
+          "package_name": "com.example.women_safety_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "671859400682-cs0fo7kihe2oc43ntrb8d5agt6vlph9g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiUeIRoenyX8gkkSByj1YF8VUqgMMzh9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "671859400682-cs0fo7kihe2oc43ntrb8d5agt6vlph9g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
